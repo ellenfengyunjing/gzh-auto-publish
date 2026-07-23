@@ -1,0 +1,23 @@
+# Sensitive config (contains AppID, AppSecret, relay keys)
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated files
+generated/
+*.png
+*.jpg
+*.jpeg
+
+# Temp files
+*.json.bak
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

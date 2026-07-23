@@ -1,0 +1,7 @@
+{
+  "title": "Article Title",
+  "digest": "Article digest/summary shown in share card",
+  "content_html_file": "/path/to/article_body.html",
+  "cover_image_path": "/path/to/cover.png",
+  "author": "Author Name"
+}
